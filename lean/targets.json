@@ -9,5 +9,33 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-121802-D9C1-HossainTwoSquaresQuantumValue",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For the arrangement $H_8$ of two four-cycles sharing a single vertex, prove that the exact quantum value is $\\Omega_{\\mathrm Q}(H_8)=1+3\\sqrt{3}$. Every admissible score is at most this value, and some admissible realization, state and odd signing attain it.",
+          "title": "Exact quantum value of Hossain’s two squares sharing a vertex",
+          "value": "The exact bound quantifies the advantage of combining two four-cycles at a cut vertex under the contextuality witness."
+        },
+        "zh": {
+          "statement": "设配置 $H_8$ 由两个仅共享一个顶点的四边形组成。证明其精确量子值为 $\\Omega_{\\mathrm Q}(H_8)=1+3\\sqrt{3}$，即每个允许的分数都不超过该值，且存在允许的实现、状态与奇符号配置达到该值。",
+          "title": "Hossain 的共顶点双四边形的精确量子值",
+          "value": "精确上界量化了两个四边形共用割点时，在这一语境性见证下可取得的量子优势。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Tahmeed Hossain"
+        ],
+        "locator": "arXiv:2612.00315v1, Proposition S11(c), p. 11, the H₈ instance of the question after Remark S26 in §S6, p. 16. Numerical evidence is in Table SV, p. 22.",
+        "path": "README.md",
+        "prior_credit": "Hossain gives a strategy attaining 1 + 3√3 in Proposition S11(c). Table SV and the “Moment-matrix bounds” paragraph report a matching numerical upper bound.",
+        "revision": "622128d6f61327df81d3ff1060fbdd82eb3f29f0",
+        "sha256": "8229d80ac068a1c90116844192cf7bebb4d5ed5800ba880e9b923e3cb72d95e0"
+      },
+      "state": "preparing",
+      "target_digest": "9426d5872c8159f53c994997976eba23b38d0219a4cbd649f26f3958970e0031"
+    }
+  }
 }
