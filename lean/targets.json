@@ -28,11 +28,11 @@
         "authors": [
           "Tahmeed Hossain"
         ],
-        "locator": "arXiv:2612.00315v1, Proposition S11(c), p. 11, the H₈ instance of the question after Remark S26 in §S6, p. 16. Numerical evidence is in Table SV, p. 22.",
+        "locator": "Hossain, first arXiv version. The Discussion on page six identifies the two-squares case of the general open question. Part C of Supplementary Proposition Eleven on page eleven gives the attaining strategy. The final paragraph of Supplementary Section Six on page sixteen states the general question. The fifth supplementary table and moment-matrix bounds paragraph on page twenty-two locate the remaining exact upper bound.",
         "path": "README.md",
-        "prior_credit": "Hossain gives a strategy attaining 1 + 3√3 in Proposition S11(c). Table SV and the “Moment-matrix bounds” paragraph report a matching numerical upper bound.",
-        "revision": "622128d6f61327df81d3ff1060fbdd82eb3f29f0",
-        "sha256": "8229d80ac068a1c90116844192cf7bebb4d5ed5800ba880e9b923e3cb72d95e0"
+        "prior_credit": "Tahmeed Hossain identified the two-squares case and gave a two-qubit strategy attaining one plus three times the square root of three. The paper reports a numerical moment-matrix bound that agrees with this score. The later Trureturing theorem proves the exact upper bound for every admissible realization, state and odd signing and verifies attainment.",
+        "revision": "8466e8ae346c91bba0de619b7ea36104c1b17cf9",
+        "sha256": "0fbfc303260cd8d939715b1aa7a729de3e4643104d76eb3df33514f3402a810c"
       },
       "state": "preparing",
       "target_digest": "9426d5872c8159f53c994997976eba23b38d0219a4cbd649f26f3958970e0031"
