@@ -24,6 +24,30 @@
           "value": "精确上界量化了两个四边形共用割点时，在这一语境性见证下可取得的量子优势。"
         }
       },
+      "review": {
+        "boundary_cases": "Repeated operators and scalar involutions are permitted. The common vertex appears once. A state cannot exist on the zero space with the required normalization, and every allowed sign pattern is covered by the upper bound.",
+        "correspondence": {
+          "conclusion": "One plus three times the square root of three bounds every admissible score and is itself an admissible score, so it is the exact quantum value.",
+          "correspondence": "The ordered Lean context list agrees with the vertex products. The score sums the real signed expectations. The greatest-element predicate states both the universal upper bound and membership at the proposed endpoint.",
+          "definitions": "The two cycles supply eight edge slots and seven vertex products. The realizations assign bounded self-adjoint involutions to edges and impose commutation whenever two edge positions share a vertex.",
+          "hypotheses": "The score allows all complex Hilbert spaces and admissible operators, normalized positive states and odd signings. A Lean state witness can be replaced by its Hermitian part, which is normalized and positive and preserves the real expectations of the self-adjoint contexts.",
+          "reviewer": "site-review-rnHNYX9X8cwAxndKkIl5IVnXF4Sh3wUfcq2WjMnWtZ4",
+          "scope": "The statement covers the explicitly identified two-square case in the original paper. The larger question for outerplanar arrangements without an even Hamiltonian cycle and the five-vertex fan case have separate source coordinates.",
+          "source_statement": "The first arXiv version by Tahmeed Hossain singles out two squares sharing one vertex in the Discussion. Part C of Supplementary Proposition Eleven supplies the attainable value, and Supplementary Section Nine explicitly leaves its exact equality with the upper bound open."
+        },
+        "dependencies": "The frozen Lean target defines the realization and score using Mathlib. The manuscript draws its definitions from Equation Two and Supplementary Sections Two and Six. The independent proof candidate imports the fixed Trureturing result.",
+        "domains": "Each Lean universe allows any complete complex inner product space, the algebra of its bounded complex-linear operators, normalized positive state expectations, and a real sign at each of seven vertices restricted to positive or negative one.",
+        "evidence": {
+          "audit_sha256": "3e96ad2399655494a7d70ccba8b35a75840b39704d8b86ddd0111a76d49d4c3a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f1820858cb5d556bc0ed1072332ff764c8a2943f9d2ab2e48b8757049abff21f"
+        },
+        "nonvacuity": "Hossain gives an admissible two-qubit realization with a normalized Bell vector and a single negative sign at vertex six. Its score equals the stated endpoint.",
+        "preparer": "site-publication-8466e8ae346c91bba0de619b7ea36104c1b17cf9",
+        "reviewer": "site-review-rnHNYX9X8cwAxndKkIl5IVnXF4Sh3wUfcq2WjMnWtZ4",
+        "source_sha256": "0fbfc303260cd8d939715b1aa7a729de3e4643104d76eb3df33514f3402a810c",
+        "target_digest": "9426d5872c8159f53c994997976eba23b38d0219a4cbd649f26f3958970e0031"
+      },
       "source": {
         "authors": [
           "Tahmeed Hossain"
@@ -34,7 +58,7 @@
         "revision": "8466e8ae346c91bba0de619b7ea36104c1b17cf9",
         "sha256": "0fbfc303260cd8d939715b1aa7a729de3e4643104d76eb3df33514f3402a810c"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9426d5872c8159f53c994997976eba23b38d0219a4cbd649f26f3958970e0031"
     }
   }

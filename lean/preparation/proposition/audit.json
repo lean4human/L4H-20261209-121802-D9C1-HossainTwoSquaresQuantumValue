@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Although zero occurs at both ends of each written cycle, it denotes the same vertex each time. Repeating an operator does not identify its edge positions.",
+      "clause": "graph",
+      "conclusion": "There is one context containing four edge positions and six contexts containing two edge positions each. The common vertex contributes exactly once.",
+      "definitions": "Each Square has four cyclic edge positions. The first and last edges of each square are incident to the same common vertex. The other three vertices of each square are distinct.",
+      "dependencies": "The cyclic edge slots and the four cross-square commutation fields describe the incidence at the common vertex. The context list realizes the seven vertex labels.",
+      "hypotheses": "The graph consists of the two cycles through zero in the order displayed in the manuscript. The labeling agrees with the source proof of the lower bound.",
+      "nonvacuity": "Both squares can be realized using the paper’s two-qubit assignment. The identity operator on every edge also gives a valid realization.",
+      "quantifiers": "Every realization has the same graph of eight edge positions and seven vertices. Operator assignments to these positions range freely subject to the incidence conditions.",
+      "scope_and_credit": "The graph is the two-squares case named by Tahmeed Hossain in the Discussion and labeled in part C of Supplementary Proposition Eleven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity, its negative, and distinct edge slots carrying equal operators are allowed, as the source definition and construction require.",
+      "clause": "edge-observables",
+      "conclusion": "An admissible assignment has a bounded self-adjoint involution on every edge. These operator conditions enter the quantification in the score set.",
+      "definitions": "Continuous complex-linear maps on the chosen Hilbert space give bounded operators. The star operation is the adjoint, and one is the identity operator.",
+      "dependencies": "Observable supplies the operator equations. The score set specializes its generic ring to the algebra of continuous complex-linear endomorphisms.",
+      "hypotheses": "The selfAdjoint and involution fields require equality with the adjoint and require the operator multiplied by itself to be the identity.",
+      "nonvacuity": "Identity operators satisfy both equations. The two-qubit realization in the paper supplies another instance with repeated nontrivial observables.",
+      "quantifiers": "Each of the eight edge slots independently stores an observable, and the operator type is fixed only after the Hilbert space is chosen.",
+      "scope_and_credit": "The settings follow the opening of Supplementary Section Two, which defines the edge observables for each realization on a Hilbert space.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two equal operators commute, including when they occupy incident positions. Coincidence of operators at nonincident positions is also permitted.",
+      "clause": "incidence-commutation",
+      "conclusion": "These fields make every vertex product independent of a choice of factor order and support the paper’s definition of the signed witness.",
+      "definitions": "The four fields on each Square give the adjacent pairs within that cycle. The four fields on Realization give the cross-square pairs at the common vertex.",
+      "dependencies": "Within each square its first and last edges commute by the closing pair. This accounts for two central pairs in addition to the four explicit cross-square pairs.",
+      "hypotheses": "Operator coincidence is allowed. The realization fields specify the incidence commutations and leave nonincident operator pairs unrestricted.",
+      "nonvacuity": "In the source construction the first right edge copies the last left edge, and the last right edge copies the first left edge. The construction remains admissible.",
+      "quantifiers": "Every unordered pair of different edge positions sharing a vertex is covered, including all six pairs among the four edges at the common vertex.",
+      "scope_and_credit": "The incidence condition comes from Supplementary Section Two. Part C of Supplementary Proposition Eleven explicitly demonstrates repeated observables.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The common vertex uses all four incident edges even when some operators coincide. The remaining vertices have degree two, so the isolated-vertex convention is unused.",
+      "clause": "context-products",
+      "conclusion": "The listed operators are the paper’s vertex context products in vertex order. Their self-adjointness follows by reversing the product and commuting the factors.",
+      "definitions": "The first entry multiplies the two incident endpoint edges of each square together. The next six entries multiply the consecutive edge pair at each peripheral vertex.",
+      "dependencies": "The list uses the two squares and their incidence fields. Its concrete order fixes the indexing of the signing and the score throughout the target.",
+      "hypotheses": "The factors commute pairwise at each vertex by the hypotheses of the realization. Each factor is a self-adjoint involution.",
+      "nonvacuity": "The source two-qubit assignment makes the common context equal to the identity and gives the six peripheral products used in the attaining strategy.",
+      "quantifiers": "The context definition returns one operator at each of the seven ordered vertex indices, with the common vertex at the first index.",
+      "scope_and_credit": "Supplementary Section Two defines the products. The construction in part C of Supplementary Proposition Eleven identifies the seven positions for this graph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positivity test ranges over all bounded operators. An operator algebra on the zero space has zero identity, and linearity rules out a state with the required normalization there.",
+      "clause": "spaces-and-states",
+      "conclusion": "All context products are self-adjoint, so Hermitian symmetrization preserves each real context expectation and hence the score. Every normalized positive state already satisfies the Lean conditions.",
+      "definitions": "A state witness is complex linear and sends the identity to one. Its real part is nonnegative on every adjoint-times-operator product.",
+      "dependencies": "Continuous complex-linear endomorphisms carry the adjoint and operator product on a complete complex inner product space. Each context expectation then uses its real part.",
+      "hypotheses": "The Hermitian part averages the functional with its adjoint conjugate. It takes each adjoint-times-operator product to the original real value, which is nonnegative by the Lean predicate. It still sends the identity to one.",
+      "nonvacuity": "A unit vector yields a normalized positive vector state. The Bell vector in the paper’s two-qubit realization gives a state at the proposed endpoint.",
+      "quantifiers": "The score set ranges over every complete complex inner product space in a universe, every realization on it, and every state and signing allowed in that realization.",
+      "scope_and_credit": "The opening paragraph of Supplementary Section Six takes all spaces, realizations and states. The Lean witness conditions give the same scores on the self-adjoint witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition permits one, three, five, or seven negative signs. The universal bound must cover all these choices.",
+      "clause": "odd-signings",
+      "conclusion": "The signs therefore have an odd number of negative entries, exactly the admissible parity for the witness in the original paper.",
+      "definitions": "OddSigning uses a disjunction at each of the seven vertices to force the value to positive or negative one, plus the product condition.",
+      "dependencies": "OddSigning and the score use the same seven indices as the context list. The product ranges over those indices once each.",
+      "hypotheses": "The product of the seven signs must be negative one. Both the pointwise restriction and the product check enter membership in the score set.",
+      "nonvacuity": "Choosing only vertex six to have the negative sign gives an odd signing, as in the construction on page eleven of the source.",
+      "quantifiers": "The signing can range over every assignment of one real sign per context, subject to the two conditions in the source.",
+      "scope_and_credit": "The witness and odd condition are in Equation Two, and the definition of quantum value ranges over all such signings in Supplementary Section Six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sum contains exactly one copy of the common context and applies across dimensions. Each context product requires commutation of its own factors.",
+      "clause": "score-and-supremum",
+      "conclusion": "Linearity of the state identifies this sum with the expectation of the signed witness in Equation Two. An attained greatest element is also the supremum required by the paper.",
+      "definitions": "The real score is the sum of the signs times the real state evaluations of the context products. The score set consists of exactly these real numbers.",
+      "dependencies": "The sum uses the context list, real part and signing. The endpoint declaration applied to the score set combines membership with an upper bound.",
+      "hypotheses": "Every summand uses the context and sign at the same vertex. The state is normalized and has nonnegative real evaluation on every adjoint-times-operator product. The signing is odd.",
+      "nonvacuity": "The identity assignment with one negative sign yields the score five on a nonzero space. The two-qubit construction yields the larger candidate value.",
+      "quantifiers": "The sum includes all seven vertices. Membership in the score set means that at least one admissible choice of space, realization, state and signing yields the specified real number.",
+      "scope_and_credit": "Equation Two supplies the witness on page two. Supplementary Section Six supplies the domain of the supremum on page fifteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The upper bound covers every dimension, every odd signing and every allowed operator coincidence. The commutation assumptions are exactly the edge incidence conditions.",
+      "clause": "universal-upper-bound",
+      "conclusion": "Every admissible score is at most the stated endpoint. This is the upper-bound direction of the exact value requested in the frozen manuscript.",
+      "definitions": "The endpoint is one plus three times the nonnegative real square root of three. The order is the real order on the score set.",
+      "dependencies": "The greatest-element relation entails that all members of the set lie below or at the proposed element. The score set supplies the universal domain.",
+      "hypotheses": "The bound uses only the graph, incidence conditions, bounded self-adjoint involutions, normalized positive expectations and odd signing conditions in that set.",
+      "nonvacuity": "The score set contains the score from Hossain’s construction. Its existence makes the upper-bound assertion a comparison with a real attainable value.",
+      "quantifiers": "The upper-bound part of the greatest-element assertion quantifies over every real member of the score set, thereby covering every admissible tuple that generates a score.",
+      "scope_and_credit": "The Discussion names this case. Supplementary Section Nine reports a numerical match and expressly leaves equality unproved. The fixed Trureturing theorem gives the exact upper bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Membership requires one realization whose score equals the endpoint exactly. The two-qubit strategy supplies that realization.",
+      "clause": "attainment",
+      "conclusion": "The candidate value is achieved by admissible data, which makes it a maximum and establishes the lower direction of the equality with the source supremum.",
+      "definitions": "Membership means actual equality of the real score to one plus three times the square root of three, by the defining equation of the score set.",
+      "dependencies": "The greatest-element relation supplies set membership. Unfolding the score set exposes the existential witnesses and their equality of score to the endpoint.",
+      "hypotheses": "The witnesses satisfy the full incidence commutation, state normalization and positivity, and sign parity conditions used in the universal upper bound.",
+      "nonvacuity": "The source gives the repeated edge operators and Bell vector, with the negative sign at vertex six, yielding the endpoint in the allowed model.",
+      "quantifiers": "The membership part of the greatest-element assertion requires a single witness tuple of a Hilbert space, realization, state and odd signing giving the exact endpoint.",
+      "scope_and_credit": "Tahmeed Hossain proved attainment in part C of Supplementary Proposition Eleven. The fixed Trureturing theorem formalizes the required attainment along with the universal bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f1820858cb5d556bc0ed1072332ff764c8a2943f9d2ab2e48b8757049abff21f",
+  "repository": "lean4human/L4H-20261209-121802-D9C1-HossainTwoSquaresQuantumValue",
+  "reviewer_operation": "site-review-rnHNYX9X8cwAxndKkIl5IVnXF4Sh3wUfcq2WjMnWtZ4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript poses the exact two-square value identified as open by Hossain in the Discussion and in the moment-matrix bounds paragraph of Supplementary Section Nine. The audit covers the graph, the incidence conditions, the edge observables and context products, all Hilbert spaces and states, every odd signing, the real signed score, its universal upper bound and an attaining realization. The proposed endpoint is admissible by Hossain’s construction in part C of Supplementary Proposition Eleven. Showing that this same value bounds the entire score set gives the exact supremum. The companion fan case and broader outerplanar question have separate source coordinates.",
+  "source_digest": "0fbfc303260cd8d939715b1aa7a729de3e4643104d76eb3df33514f3402a810c",
+  "target_id": "proposition"
+}
